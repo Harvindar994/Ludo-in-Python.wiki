@@ -32,6 +32,6 @@ carries any error but is not detectable.
 
 Enjoy This Game
 * Developed By: Harvindar Singh (in 2019)
-* Official Website: [Brightgoal](www.brightgoal.in)
+* Official Website: [Brightgoal](https://www.brightgoal.in)
 * Support Email: support@brightgoal.in
 * Gmail: brightgoal994@gmail.com
